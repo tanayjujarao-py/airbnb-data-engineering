@@ -248,6 +248,7 @@ Contains booking-level information.
 | **AWS S3**        | Cloud object storage                                  |
 | **Jinja**         | Dynamic SQL and dbt macros                            |
 | **uv**            | Python dependency and environment management          |
+| **sqlfmt**        | SQL formatting and linting                            |
 | **Git**           | Version control                                       |
 | **GitHub**        | Source code management                                |
 
@@ -522,3 +523,7 @@ AWS credentials and Snowflake passwords should always be stored locally or provi
 *Data Analytics & Data Engineering Enthusiast*
 
 🔗 GitHub: [github.com/tanayjujarao-py](https://github.com/tanayjujarao-py)
+
+---
+<!-- pushpen-footer -->
+Documentation automatically generated and kept up to date by [Pushpen](https://pushpen.dev).
